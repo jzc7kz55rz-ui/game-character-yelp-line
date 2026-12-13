@@ -17,6 +17,7 @@ def entry_text():
 
 
 def emit():
+    # Respawn, review, repeat.
     target = Path("/output/entry.txt")
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
